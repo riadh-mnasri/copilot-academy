@@ -7,6 +7,7 @@ export const BRAND = {
   repoUrl: "https://github.com/riadh-mnasri/copilot-academy",
   progressKey: "copilot-academy-progress-v1",
   agentLabel: "Copilot",
+  pwa: { shortName: "Copilot Academy", background: "#f6f8fa", backgroundDark: "#0d1117" },
   diagram: { bg1: "#0d1117", bg2: "#14304f", core1: "#7cb8ff", core2: "#0b6bcb", call: "#f0883e", result: "#3fb950", memory: "#d29922", callText: "#ffc89a", resultText: "#a6e9b4", toolBg: "#12301c", memoryBg: "#33280c", memoryText: "#f2d38a", toolSample: "open_pr()" },
   og: { background: "linear-gradient(135deg, #0d1117 0%, #14304f 100%)", dots: ["#4493f8", "#3fb950", "#f0883e"], highlight: "#4493f8" },
   fr: {

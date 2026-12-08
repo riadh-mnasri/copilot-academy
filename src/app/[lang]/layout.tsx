@@ -1,5 +1,5 @@
 // © 2026 Riadh MNASRI. MIT License.
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -10,6 +10,7 @@ import { LangSwitch, NavLinks, ThemeToggle } from "@/components/header-controls"
 import { getDictionary, isLocale, LOCALES } from "@/lib/i18n";
 import { SITE_URL } from "@/lib/site";
 import { BRAND } from "@/lib/brand";
+import { ServiceWorkerRegister } from "@/components/sw-register";
 
 const jakarta = localFont({
   src: "../../../node_modules/@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-wght-normal.woff2",
@@ -27,6 +28,13 @@ const jetbrains = localFont({
   weight: "100 800",
 });
 
+export const viewport: Viewport = {
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: BRAND.pwa.background },
+    { media: "(prefers-color-scheme: dark)", color: BRAND.pwa.backgroundDark },
+  ],
+};
+
 export function generateStaticParams() {
   return LOCALES.map((lang) => ({ lang }));
 }
@@ -42,6 +50,7 @@ export async function generateMetadata({ params }: LayoutProps<"/[lang]">): Prom
     openGraph: { type: "website", siteName: t.siteName, locale: lang === "fr" ? "fr_FR" : "en_US" },
     twitter: { card: "summary_large_image" },
     alternates: { languages: { fr: "/fr", en: "/en" } },
+    appleWebApp: { capable: true, title: BRAND.pwa.shortName, statusBarStyle: "default" },
   };
 }
 
@@ -60,6 +69,7 @@ export default async function LangLayout({ children, params }: LayoutProps<"/[la
   return (
     <html lang={lang} suppressHydrationWarning className={`${jakarta.variable} ${bricolage.variable} ${jetbrains.variable}`}>
       <body className="min-h-screen font-sans">
+        <ServiceWorkerRegister />
         <ThemeProvider>
           <header className="sticky top-0 z-40 border-b border-line/80 bg-bg/80 backdrop-blur-md">
             <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-2 px-3 sm:gap-4 sm:px-4">
