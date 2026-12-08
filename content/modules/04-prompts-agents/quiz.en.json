@@ -1,0 +1,74 @@
+[
+ {
+  "question": "Where does a repo prompt file go?",
+  "options": [
+   ".github/prompts/NAME.prompt.md",
+   ".github/agents/NAME.md",
+   "prompts.json",
+   ".vscode/prompts/"
+  ],
+  "answer": 0,
+  "explanation": "Prompt files go in .github/prompts/ with the .prompt.md extension.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Which field is required in a custom agent?",
+  "options": [
+   "model",
+   "tools",
+   "description",
+   "target"
+  ],
+  "answer": 2,
+  "explanation": "The description is required: it says when to use the agent.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Which file defines a skill?",
+  "options": [
+   "skill.json",
+   "SKILL.md in the skill folder",
+   "README.md",
+   "AGENTS.md"
+  ],
+  "answer": 1,
+  "explanation": "A skill is a folder containing a SKILL.md, with optional supporting files.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "What does the target: github-copilot header of an agent do?",
+  "options": [
+   "It picks the model",
+   "It limits the agent to one surface",
+   "It grants every tool",
+   "It publishes the agent"
+  ],
+  "answer": 1,
+  "explanation": "target limits the agent to vscode or to github-copilot.",
+  "difficulty": "hard"
+ },
+ {
+  "question": "You want to block a dangerous command automatically before it runs. Which tool?",
+  "options": [
+   "A prompt file",
+   "A skill",
+   "A hook",
+   "An instruction"
+  ],
+  "answer": 2,
+  "explanation": "A hook runs a script at a precise moment, for example before a tool runs.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Where do you put a skill only you use, across all your repos?",
+  "options": [
+   "~/.copilot/skills/",
+   ".github/skills/",
+   "/usr/local/skills/",
+   ".vscode/skills/"
+  ],
+  "answer": 0,
+  "explanation": "Personal skills go in ~/.copilot/skills; repo skills in .github/skills.",
+  "difficulty": "medium"
+ }
+]

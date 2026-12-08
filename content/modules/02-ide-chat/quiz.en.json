@@ -1,0 +1,74 @@
+[
+ {
+  "question": "Which key accepts a completion?",
+  "options": [
+   "Enter",
+   "Tab",
+   "Space",
+   "Ctrl+S"
+  ],
+  "answer": 1,
+  "explanation": "Tab accepts the suggestion; Esc rejects it.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Which mode do you pick to understand code without changing anything?",
+  "options": [
+   "Agent",
+   "Edit",
+   "Ask",
+   "Plan"
+  ],
+  "answer": 2,
+  "explanation": "Ask answers questions without touching files.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "What does #selection refer to?",
+  "options": [
+   "The whole project",
+   "The code selected in the editor",
+   "The last commit",
+   "The terminal"
+  ],
+  "answer": 1,
+  "explanation": "#selection gives Copilot the currently selected code.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Which participant knows the integrated terminal?",
+  "options": [
+   "@github",
+   "@vscode",
+   "@workspace",
+   "@terminal"
+  ],
+  "answer": 3,
+  "explanation": "@terminal can explain and suggest terminal commands.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "In Agent mode, what happens before a command runs?",
+  "options": [
+   "Nothing, it runs right away",
+   "Copilot asks for your approval",
+   "It is sent to an admin",
+   "It runs in the cloud"
+  ],
+  "answer": 1,
+  "explanation": "Copilot asks for confirmation before running a command; read it before accepting.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Which command fixes a failing test?",
+  "options": [
+   "/fixTestFailure",
+   "/tests",
+   "/explain",
+   "/new"
+  ],
+  "answer": 0,
+  "explanation": "/fixTestFailure is dedicated to failing tests; /tests generates new ones.",
+  "difficulty": "medium"
+ }
+]

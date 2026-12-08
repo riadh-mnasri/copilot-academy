@@ -1,0 +1,74 @@
+[
+ {
+  "question": "Quelle différence entre le chat et l'agent ?",
+  "options": [
+   "Aucune, ce sont deux noms",
+   "L'agent agit sur plusieurs fichiers et lance des commandes pour atteindre un objectif",
+   "Le chat est payant, l'agent gratuit",
+   "L'agent ne fonctionne que dans le terminal"
+  ],
+  "answer": 1,
+  "explanation": "Le chat répond et propose ; l'agent enchaîne les actions (lecture, modification, commandes) jusqu'à l'objectif.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Que vaut un crédit Copilot ?",
+  "options": [
+   "0,01 $",
+   "0,10 $",
+   "1 $",
+   "Une requête, quel que soit le modèle"
+  ],
+  "answer": 0,
+  "explanation": "Un crédit vaut 0,01 $ ; la consommation dépend des tokens et du modèle.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Quand le compteur de crédits revient-il à zéro ?",
+  "options": [
+   "À la date anniversaire de l'abonnement",
+   "Chaque lundi",
+   "Le 1er du mois",
+   "Jamais, il se cumule"
+  ],
+  "answer": 2,
+  "explanation": "Les crédits sont remis à zéro le 1er de chaque mois.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Quel avantage offre le choix Auto du modèle ?",
+  "options": [
+   "Il désactive la facturation",
+   "Il force le modèle le plus puissant",
+   "Il coûte 10 % de crédits en moins",
+   "Il est réservé à Enterprise"
+  ],
+  "answer": 2,
+  "explanation": "La sélection automatique applique une remise de 10 % sur les crédits consommés.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Sur l'offre Free, comment sont limitées les complétions ?",
+  "options": [
+   "Elles sont illimitées",
+   "2 000 par mois",
+   "50 par jour",
+   "Elles n'existent pas"
+  ],
+  "answer": 1,
+  "explanation": "Free limite les complétions à 2 000 par mois ; les offres payantes les rendent illimitées.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Où se fait la revue de code par Copilot ?",
+  "options": [
+   "Uniquement dans VS Code",
+   "Sur les pull requests de github.com",
+   "Dans le CLI seulement",
+   "Dans un outil séparé"
+  ],
+  "answer": 1,
+  "explanation": "La revue de code se demande sur une pull request, sur github.com (module 08).",
+  "difficulty": "easy"
+ }
+]

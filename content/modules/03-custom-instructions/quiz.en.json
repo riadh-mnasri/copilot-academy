@@ -1,0 +1,74 @@
+[
+ {
+  "question": "Where do instructions that apply to the whole repo go?",
+  "options": [
+   ".github/copilot-instructions.md",
+   "README.md",
+   ".vscode/settings.json",
+   "docs/copilot.md"
+  ],
+  "answer": 0,
+  "explanation": "The .github/copilot-instructions.md file is read for every request in the repo.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "What is the applyTo header for?",
+  "options": [
+   "Picking the model",
+   "Limiting instructions to files matching a pattern",
+   "Assigning a reviewer",
+   "Enabling MCP"
+  ],
+  "answer": 1,
+  "explanation": "applyTo activates the instructions file only for targeted files, for example **/*.ts.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Which folder holds .instructions.md files?",
+  "options": [
+   ".copilot/",
+   ".github/prompts/",
+   ".github/instructions/",
+   "src/instructions/"
+  ],
+  "answer": 2,
+  "explanation": "Targeted files go in .github/instructions/.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Two AGENTS.md files exist, at the root and in apps/api. Which one does an agent editing apps/api/User.java follow?",
+  "options": [
+   "The root one",
+   "The apps/api one, the closest",
+   "Neither",
+   "The most recently edited"
+  ],
+  "answer": 1,
+  "explanation": "The file closest to the code concerned wins.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Which excludeAgent value removes instructions from code review?",
+  "options": [
+   "\"review\"",
+   "\"pr\"",
+   "\"cloud-agent\"",
+   "\"code-review\""
+  ],
+  "answer": 3,
+  "explanation": "excludeAgent: \"code-review\" excludes review; \"cloud-agent\" excludes the cloud agent.",
+  "difficulty": "hard"
+ },
+ {
+  "question": "On conflict, which level of instructions wins?",
+  "options": [
+   "Organization",
+   "Repo",
+   "Personal",
+   "The most recent"
+  ],
+  "answer": 2,
+  "explanation": "The order is personal, then repo, then organization.",
+  "difficulty": "hard"
+ }
+]

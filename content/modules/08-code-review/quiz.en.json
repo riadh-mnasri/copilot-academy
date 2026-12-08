@@ -1,0 +1,74 @@
+[
+ {
+  "question": "How do you request a Copilot review on a pull request?",
+  "options": [
+   "Comment /review",
+   "Add Copilot under Reviewers",
+   "Assign the PR to Copilot",
+   "Add a review label"
+  ],
+  "answer": 1,
+  "explanation": "You add Copilot to the pull request's Reviewers list.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "What is the default effort level?",
+  "options": [
+   "Lite",
+   "Balanced",
+   "Max",
+   "Adaptive"
+  ],
+  "answer": 1,
+  "explanation": "Balanced is the default level.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Which ruleset rule automates review?",
+  "options": [
+   "Require status checks",
+   "Automatically request Copilot code review",
+   "Require signed commits",
+   "Block force pushes"
+  ],
+  "answer": 1,
+  "explanation": "The \"Automatically request Copilot code review\" rule triggers a review on every pull request.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Which effort level for a change in the payments module?",
+  "options": [
+   "Lite",
+   "Balanced",
+   "Max",
+   "No review"
+  ],
+  "answer": 2,
+  "explanation": "Max is justified on critical code, despite costing about $10 per review.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "About how much does a Lite review cost?",
+  "options": [
+   "$0.25",
+   "$1.50",
+   "$10",
+   "Free"
+  ],
+  "answer": 0,
+  "explanation": "Lite costs about $0.25, Balanced $1.50, Max $10.",
+  "difficulty": "hard"
+ },
+ {
+  "question": "How do you stop an instructions file from applying to review?",
+  "options": [
+   "Delete it",
+   "applyTo: none",
+   "excludeAgent: \"code-review\"",
+   "Rename it to .txt"
+  ],
+  "answer": 2,
+  "explanation": "excludeAgent: \"code-review\" removes that instructions file from review.",
+  "difficulty": "hard"
+ }
+]

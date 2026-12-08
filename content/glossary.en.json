@@ -1,0 +1,102 @@
+[
+ {
+  "term": "Completion",
+  "definition": "Grey code suggestion while typing, accepted with Tab.",
+  "module": "ide-chat"
+ },
+ {
+  "term": "Credit",
+  "definition": "Copilot's billing unit: 1 credit is worth $0.01, reset on the 1st of the month.",
+  "module": "discover"
+ },
+ {
+  "term": "Auto",
+  "definition": "Automatic model selection, with 10% fewer credits.",
+  "module": "discover"
+ },
+ {
+  "term": "Ask mode",
+  "definition": "Chat mode that answers questions without editing files.",
+  "module": "ide-chat"
+ },
+ {
+  "term": "Agent mode",
+  "definition": "Mode where Copilot edits several files and runs commands to reach a goal.",
+  "module": "ide-chat"
+ },
+ {
+  "term": "Participant",
+  "definition": "Specialised chat participant, such as @github, @terminal or @vscode.",
+  "module": "ide-chat"
+ },
+ {
+  "term": "Context variable",
+  "definition": "Reference starting with #, such as #file or #selection, that says what to look at.",
+  "module": "ide-chat"
+ },
+ {
+  "term": "copilot-instructions.md",
+  "definition": "The .github/copilot-instructions.md file: instructions read for every request in the repo.",
+  "module": "custom-instructions"
+ },
+ {
+  "term": "applyTo",
+  "definition": "Header of a .instructions.md file that limits instructions to files matching a pattern.",
+  "module": "custom-instructions"
+ },
+ {
+  "term": "AGENTS.md",
+  "definition": "Instructions file shared by several agents; the one closest to the code wins.",
+  "module": "custom-instructions"
+ },
+ {
+  "term": "Prompt file",
+  "definition": "A .github/prompts/NAME.prompt.md file that makes a request reusable in the IDE.",
+  "module": "prompts-agents"
+ },
+ {
+  "term": "Custom agent",
+  "definition": "Role defined in .github/agents/ with a description, tools and optionally a model.",
+  "module": "prompts-agents"
+ },
+ {
+  "term": "Skill",
+  "definition": "Folder with a SKILL.md and supporting files, loaded when the task matches.",
+  "module": "prompts-agents"
+ },
+ {
+  "term": "Hook",
+  "definition": "Script run at a precise moment of the agent's work, declared in .github/hooks/.",
+  "module": "prompts-agents"
+ },
+ {
+  "term": "MCP",
+  "definition": "Model Context Protocol: open standard to expose tools to agents.",
+  "module": "mcp"
+ },
+ {
+  "term": "Prompt injection",
+  "definition": "Malicious text hidden in data (issue, web page) that tries to hijack the agent.",
+  "module": "mcp"
+ },
+ {
+  "term": "Copilot CLI",
+  "definition": "Copilot in the terminal, started with the copilot command.",
+  "module": "cli"
+ },
+ {
+  "term": "--yolo",
+  "definition": "CLI option that removes the guardrails, for disposable environments only.",
+  "module": "cli"
+ },
+ {
+  "term": "Cloud agent",
+  "definition": "Agent that handles an issue in an isolated environment and opens a pull request.",
+  "module": "cloud-agent"
+ },
+ {
+  "term": "Ruleset",
+  "definition": "Set of GitHub rules for a repo or organization, which can request a Copilot review automatically.",
+  "module": "code-review"
+ }
+]

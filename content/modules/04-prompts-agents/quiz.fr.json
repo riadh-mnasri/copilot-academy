@@ -1,0 +1,74 @@
+[
+ {
+  "question": "Où se range un fichier de prompt de dépôt ?",
+  "options": [
+   ".github/prompts/NOM.prompt.md",
+   ".github/agents/NOM.md",
+   "prompts.json",
+   ".vscode/prompts/"
+  ],
+  "answer": 0,
+  "explanation": "Les fichiers de prompt vont dans .github/prompts/ avec l'extension .prompt.md.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Quel champ est obligatoire dans un agent personnalisé ?",
+  "options": [
+   "model",
+   "tools",
+   "description",
+   "target"
+  ],
+  "answer": 2,
+  "explanation": "La description est obligatoire : elle dit quand utiliser l'agent.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Quel fichier définit un skill ?",
+  "options": [
+   "skill.json",
+   "SKILL.md dans le dossier du skill",
+   "README.md",
+   "AGENTS.md"
+  ],
+  "answer": 1,
+  "explanation": "Un skill est un dossier contenant un SKILL.md, avec d'éventuels fichiers d'appui.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Que fait l'en-tête target: github-copilot d'un agent ?",
+  "options": [
+   "Il choisit le modèle",
+   "Il limite l'agent à une surface",
+   "Il donne tous les outils",
+   "Il publie l'agent"
+  ],
+  "answer": 1,
+  "explanation": "target limite l'agent à vscode ou à github-copilot.",
+  "difficulty": "hard"
+ },
+ {
+  "question": "Vous voulez bloquer automatiquement une commande dangereuse avant son exécution. Quel outil ?",
+  "options": [
+   "Un fichier de prompt",
+   "Un skill",
+   "Un hook",
+   "Une instruction"
+  ],
+  "answer": 2,
+  "explanation": "Un hook lance un script à un moment précis, par exemple avant l'exécution d'un outil.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Où placer un skill que vous seul utilisez, dans tous vos dépôts ?",
+  "options": [
+   "~/.copilot/skills/",
+   ".github/skills/",
+   "/usr/local/skills/",
+   ".vscode/skills/"
+  ],
+  "answer": 0,
+  "explanation": "Les skills personnels vont dans ~/.copilot/skills ; ceux du dépôt dans .github/skills.",
+  "difficulty": "medium"
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "question": "Comment demander une revue à Copilot sur une pull request ?",
+  "options": [
+   "Commenter /review",
+   "Ajouter Copilot dans Reviewers",
+   "Assigner la PR à Copilot",
+   "Ajouter un label review"
+  ],
+  "answer": 1,
+  "explanation": "On ajoute Copilot dans la liste Reviewers de la pull request.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Quel est le niveau d'effort par défaut ?",
+  "options": [
+   "Lite",
+   "Balanced",
+   "Max",
+   "Adaptive"
+  ],
+  "answer": 1,
+  "explanation": "Balanced est le niveau par défaut.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Quelle règle de ruleset automatise la revue ?",
+  "options": [
+   "Require status checks",
+   "Automatically request Copilot code review",
+   "Require signed commits",
+   "Block force pushes"
+  ],
+  "answer": 1,
+  "explanation": "La règle « Automatically request Copilot code review » déclenche la revue sur chaque pull request.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Quel niveau d'effort pour un changement dans le module de paiement ?",
+  "options": [
+   "Lite",
+   "Balanced",
+   "Max",
+   "Aucune revue"
+  ],
+  "answer": 2,
+  "explanation": "Max se justifie sur le code critique, malgré un coût d'environ 10 $ la revue.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Environ combien coûte une revue en Lite ?",
+  "options": [
+   "0,25 $",
+   "1,50 $",
+   "10 $",
+   "Gratuit"
+  ],
+  "answer": 0,
+  "explanation": "Lite coûte environ 0,25 $, Balanced 1,50 $, Max 10 $.",
+  "difficulty": "hard"
+ },
+ {
+  "question": "Comment empêcher qu'un fichier de consignes s'applique à la revue ?",
+  "options": [
+   "Le supprimer",
+   "applyTo: none",
+   "excludeAgent: \"code-review\"",
+   "Le renommer en .txt"
+  ],
+  "answer": 2,
+  "explanation": "excludeAgent: \"code-review\" retire ce fichier de consignes de la revue.",
+  "difficulty": "hard"
+ }
+]

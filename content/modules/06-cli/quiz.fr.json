@@ -1,0 +1,74 @@
+[
+ {
+  "question": "Quelle version de Node faut-il pour installer Copilot CLI avec npm ?",
+  "options": [
+   "Node 16",
+   "Node 18",
+   "Node 20",
+   "Node 22 ou plus"
+  ],
+  "answer": 3,
+  "explanation": "L'installation npm demande Node 22 ou plus récent.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Quel raccourci change de mode (plan, autopilot) ?",
+  "options": [
+   "Ctrl+C",
+   "Shift+Tab",
+   "Alt+M",
+   "Échap"
+  ],
+  "answer": 1,
+  "explanation": "Shift+Tab fait passer en mode plan ou en autopilot.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Que fait `--allow-tool 'shell(git:*)' --deny-tool 'shell(git push)'` ?",
+  "options": [
+   "Interdit git",
+   "Autorise git sauf git push",
+   "Autorise tout",
+   "Pousse automatiquement"
+  ],
+  "answer": 1,
+  "explanation": "Toutes les commandes git sont permises, mais l'interdiction de git push est prioritaire.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Dans quel cas --yolo est-il acceptable ?",
+  "options": [
+   "Sur le poste de travail principal",
+   "En production",
+   "Dans un environnement jetable",
+   "Jamais, l'option n'existe pas"
+  ],
+  "answer": 2,
+  "explanation": "--yolo retire les garde-fous ; on le réserve à un conteneur ou une machine jetable.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Quelle commande confie la tâche à l'agent cloud ?",
+  "options": [
+   "/fleet",
+   "/pr",
+   "/delegate",
+   "/agent"
+  ],
+  "answer": 2,
+  "explanation": "/delegate passe la main à l'agent cloud, qui travaille dans son environnement et ouvre une pull request.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Où se trouvent les réglages personnels du CLI ?",
+  "options": [
+   "~/.copilot/settings.json",
+   ".github/copilot.json",
+   "~/.config/gh/config.yml",
+   ".vscode/settings.json"
+  ],
+  "answer": 0,
+  "explanation": "Les réglages vont dans ~/.copilot/settings.json, les consignes dans ~/.copilot/copilot-instructions.md.",
+  "difficulty": "hard"
+ }
+]

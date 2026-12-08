@@ -1,0 +1,74 @@
+[
+ {
+  "question": "What is the difference between chat and the agent?",
+  "options": [
+   "None, they are two names",
+   "The agent works across several files and runs commands to reach a goal",
+   "Chat is paid, the agent is free",
+   "The agent only works in the terminal"
+  ],
+  "answer": 1,
+  "explanation": "Chat answers and proposes; the agent chains actions (reading, editing, commands) until the goal is met.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "What is one Copilot credit worth?",
+  "options": [
+   "$0.01",
+   "$0.10",
+   "$1",
+   "One request, whatever the model"
+  ],
+  "answer": 0,
+  "explanation": "One credit is $0.01; usage depends on tokens and model.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "When does the credit counter reset?",
+  "options": [
+   "On the subscription anniversary",
+   "Every Monday",
+   "On the 1st of the month",
+   "Never, it accumulates"
+  ],
+  "answer": 2,
+  "explanation": "Credits reset on the 1st of every month.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "What does Auto model selection give you?",
+  "options": [
+   "It turns billing off",
+   "It forces the strongest model",
+   "It costs 10% fewer credits",
+   "It is Enterprise only"
+  ],
+  "answer": 2,
+  "explanation": "Automatic selection applies a 10% discount on credits used.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "On the Free plan, how are completions limited?",
+  "options": [
+   "They are unlimited",
+   "2,000 per month",
+   "50 per day",
+   "They do not exist"
+  ],
+  "answer": 1,
+  "explanation": "Free caps completions at 2,000 per month; paid plans make them unlimited.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Where does Copilot code review happen?",
+  "options": [
+   "Only in VS Code",
+   "On pull requests on github.com",
+   "Only in the CLI",
+   "In a separate tool"
+  ],
+  "answer": 1,
+  "explanation": "Code review is requested on a pull request, on github.com (module 08).",
+  "difficulty": "easy"
+ }
+]

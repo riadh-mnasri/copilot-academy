@@ -1,0 +1,74 @@
+[
+ {
+  "question": "Quelle touche accepte une complétion ?",
+  "options": [
+   "Entrée",
+   "Tab",
+   "Espace",
+   "Ctrl+S"
+  ],
+  "answer": 1,
+  "explanation": "Tab accepte la proposition ; Échap la refuse.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Quel mode choisir pour comprendre du code sans rien modifier ?",
+  "options": [
+   "Agent",
+   "Edit",
+   "Ask",
+   "Plan"
+  ],
+  "answer": 2,
+  "explanation": "Ask répond aux questions sans toucher aux fichiers.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Que désigne #selection ?",
+  "options": [
+   "Tout le projet",
+   "Le code sélectionné dans l'éditeur",
+   "Le dernier commit",
+   "Le terminal"
+  ],
+  "answer": 1,
+  "explanation": "#selection donne à Copilot le code actuellement sélectionné.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Quel participant connaît le terminal intégré ?",
+  "options": [
+   "@github",
+   "@vscode",
+   "@workspace",
+   "@terminal"
+  ],
+  "answer": 3,
+  "explanation": "@terminal sait expliquer et proposer des commandes du terminal.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "En mode Agent, que se passe-t-il avant l'exécution d'une commande ?",
+  "options": [
+   "Rien, elle part directement",
+   "Copilot demande votre accord",
+   "Elle est envoyée à un admin",
+   "Elle est exécutée dans le cloud"
+  ],
+  "answer": 1,
+  "explanation": "Copilot demande une confirmation avant de lancer une commande ; lisez-la avant d'accepter.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Quelle commande corrige un test qui échoue ?",
+  "options": [
+   "/fixTestFailure",
+   "/tests",
+   "/explain",
+   "/new"
+  ],
+  "answer": 0,
+  "explanation": "/fixTestFailure est dédiée aux tests en échec ; /tests en génère de nouveaux.",
+  "difficulty": "medium"
+ }
+]

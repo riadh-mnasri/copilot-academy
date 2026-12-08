@@ -1,0 +1,74 @@
+[
+ {
+  "question": "Which Node version do you need to install Copilot CLI with npm?",
+  "options": [
+   "Node 16",
+   "Node 18",
+   "Node 20",
+   "Node 22 or later"
+  ],
+  "answer": 3,
+  "explanation": "The npm install requires Node 22 or later.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Which shortcut switches mode (plan, autopilot)?",
+  "options": [
+   "Ctrl+C",
+   "Shift+Tab",
+   "Alt+M",
+   "Esc"
+  ],
+  "answer": 1,
+  "explanation": "Shift+Tab switches to plan mode or autopilot.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "What does `--allow-tool 'shell(git:*)' --deny-tool 'shell(git push)'` do?",
+  "options": [
+   "Denies git",
+   "Allows git except git push",
+   "Allows everything",
+   "Pushes automatically"
+  ],
+  "answer": 1,
+  "explanation": "Every git command is allowed, but the git push denial takes precedence.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "When is --yolo acceptable?",
+  "options": [
+   "On your main workstation",
+   "In production",
+   "In a disposable environment",
+   "Never, the option does not exist"
+  ],
+  "answer": 2,
+  "explanation": "--yolo removes the guardrails; keep it for a container or disposable machine.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Which command hands the task to the cloud agent?",
+  "options": [
+   "/fleet",
+   "/pr",
+   "/delegate",
+   "/agent"
+  ],
+  "answer": 2,
+  "explanation": "/delegate passes the task to the cloud agent, which works in its own environment and opens a pull request.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Where are the CLI's personal settings?",
+  "options": [
+   "~/.copilot/settings.json",
+   ".github/copilot.json",
+   "~/.config/gh/config.yml",
+   ".vscode/settings.json"
+  ],
+  "answer": 0,
+  "explanation": "Settings go in ~/.copilot/settings.json, instructions in ~/.copilot/copilot-instructions.md.",
+  "difficulty": "hard"
+ }
+]

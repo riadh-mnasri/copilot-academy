@@ -1,0 +1,74 @@
+[
+ {
+  "question": "Comment confier un ticket à l'agent cloud ?",
+  "options": [
+   "Ajouter le label copilot",
+   "Choisir Copilot dans Assignees",
+   "Envoyer un email",
+   "Créer une branche copilot/"
+  ],
+  "answer": 1,
+  "explanation": "On assigne le ticket à Copilot, ou on passe par github.com/copilot/agents.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Que produit l'agent cloud à la fin de son travail ?",
+  "options": [
+   "Une pull request",
+   "Un commit direct sur main",
+   "Un fichier ZIP",
+   "Un message dans le ticket seulement"
+  ],
+  "answer": 0,
+  "explanation": "Il ouvre une pull request, soumise aux règles habituelles de revue.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Dans une organisation Business, l'agent n'apparaît pas dans Assignees. Pourquoi ?",
+  "options": [
+   "Le dépôt est trop gros",
+   "Un administrateur ne l'a pas encore activé",
+   "Il faut l'offre Free",
+   "Il faut installer le CLI"
+  ],
+  "answer": 1,
+  "explanation": "En Business et Enterprise, l'agent cloud doit être activé par un administrateur.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Quel est l'état du pare-feu de l'environnement de l'agent par défaut ?",
+  "options": [
+   "Désactivé",
+   "Inexistant",
+   "Actif seulement le week-end",
+   "Actif"
+  ],
+  "answer": 3,
+  "explanation": "Le pare-feu est actif par défaut et limite l'accès à internet.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Quel élément manque le plus souvent dans un ticket confié à un agent ?",
+  "options": [
+   "La couleur du label",
+   "Le critère de fin vérifiable",
+   "Le nom de l'auteur",
+   "La date de création"
+  ],
+  "answer": 1,
+  "explanation": "Sans critère de fin (tests à faire passer, comportement attendu), l'agent ne sait pas quand il a réussi.",
+  "difficulty": "hard"
+ },
+ {
+  "question": "Comment demander une correction à l'agent sur sa pull request ?",
+  "options": [
+   "Fermer et rouvrir la PR",
+   "Supprimer la branche",
+   "Commenter la PR en mentionnant @copilot",
+   "Réassigner le ticket à soi"
+  ],
+  "answer": 2,
+  "explanation": "Un commentaire de revue qui mentionne @copilot relance l'agent sur la même pull request.",
+  "difficulty": "medium"
+ }
+]

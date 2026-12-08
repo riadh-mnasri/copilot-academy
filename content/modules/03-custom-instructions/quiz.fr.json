@@ -1,0 +1,74 @@
+[
+ {
+  "question": "Où placer les consignes qui s'appliquent à tout le dépôt ?",
+  "options": [
+   ".github/copilot-instructions.md",
+   "README.md",
+   ".vscode/settings.json",
+   "docs/copilot.md"
+  ],
+  "answer": 0,
+  "explanation": "Le fichier .github/copilot-instructions.md est lu pour toutes les demandes du dépôt.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "À quoi sert l'en-tête applyTo ?",
+  "options": [
+   "À choisir le modèle",
+   "À limiter les consignes aux fichiers qui correspondent à un motif",
+   "À désigner un relecteur",
+   "À activer MCP"
+  ],
+  "answer": 1,
+  "explanation": "applyTo active le fichier de consignes seulement pour les fichiers ciblés, par exemple **/*.ts.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Dans quel dossier vont les fichiers .instructions.md ?",
+  "options": [
+   ".copilot/",
+   ".github/prompts/",
+   ".github/instructions/",
+   "src/instructions/"
+  ],
+  "answer": 2,
+  "explanation": "Les fichiers ciblés vont dans .github/instructions/.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Deux AGENTS.md existent, à la racine et dans apps/api. Lequel suit un agent qui modifie apps/api/User.java ?",
+  "options": [
+   "Celui de la racine",
+   "Celui de apps/api, le plus proche",
+   "Aucun",
+   "Celui modifié en dernier"
+  ],
+  "answer": 1,
+  "explanation": "Le fichier le plus proche du code concerné l'emporte.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Quelle valeur d'excludeAgent retire des consignes de la revue de code ?",
+  "options": [
+   "\"review\"",
+   "\"pr\"",
+   "\"cloud-agent\"",
+   "\"code-review\""
+  ],
+  "answer": 3,
+  "explanation": "excludeAgent: \"code-review\" exclut la revue ; \"cloud-agent\" exclut l'agent cloud.",
+  "difficulty": "hard"
+ },
+ {
+  "question": "En cas de conflit, quel niveau de consignes l'emporte ?",
+  "options": [
+   "Organisation",
+   "Dépôt",
+   "Personnel",
+   "Le plus récent"
+  ],
+  "answer": 2,
+  "explanation": "L'ordre est personnel, puis dépôt, puis organisation.",
+  "difficulty": "hard"
+ }
+]

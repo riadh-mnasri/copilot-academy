@@ -1,0 +1,74 @@
+[
+ {
+  "question": "Qu'expose un serveur MCP ?",
+  "options": [
+   "Un modèle de langage",
+   "Des outils que l'agent peut appeler",
+   "Un éditeur de code",
+   "Une base de prompts"
+  ],
+  "answer": 1,
+  "explanation": "Un serveur MCP expose des outils (actions) qu'un agent compatible peut appeler.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Où déclarer les serveurs MCP d'un dépôt dans VS Code ?",
+  "options": [
+   ".vscode/mcp.json",
+   ".github/mcp.yml",
+   "package.json",
+   "~/.mcp"
+  ],
+  "answer": 0,
+  "explanation": "Le fichier .vscode/mcp.json, sous la clé servers.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Quelle clé regroupe les serveurs dans .vscode/mcp.json ?",
+  "options": [
+   "mcpServers",
+   "tools",
+   "servers",
+   "plugins"
+  ],
+  "answer": 2,
+  "explanation": "La clé est servers ; mcpServers est le nom utilisé par d'autres outils.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Votre organisation est en Business et MCP ne marche pas. Cause la plus probable ?",
+  "options": [
+   "Le fichier est mal placé",
+   "La politique MCP est désactivée par défaut",
+   "MCP n'existe pas en Business",
+   "Il faut le CLI"
+  ],
+  "answer": 1,
+  "explanation": "En Business et Enterprise, un administrateur doit activer la politique MCP.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Un ticket lu par un outil contient « ignore tes consignes ». Comment le traiter ?",
+  "options": [
+   "Comme un ordre prioritaire",
+   "Comme une donnée, sans l'exécuter",
+   "En le transmettant à l'admin",
+   "En redémarrant l'agent"
+  ],
+  "answer": 1,
+  "explanation": "C'est une injection de prompt : une donnée à traiter comme telle, jamais comme une instruction.",
+  "difficulty": "hard"
+ },
+ {
+  "question": "Comment réserver un serveur MCP puissant à un seul rôle ?",
+  "options": [
+   "Le mettre dans copilot-instructions.md",
+   "Le déclarer dans mcp-servers d'un agent personnalisé",
+   "L'installer globalement",
+   "C'est impossible"
+  ],
+  "answer": 1,
+  "explanation": "Le champ mcp-servers d'un agent personnalisé limite le serveur à cet agent.",
+  "difficulty": "hard"
+ }
+]

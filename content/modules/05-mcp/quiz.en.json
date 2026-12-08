@@ -1,0 +1,74 @@
+[
+ {
+  "question": "What does an MCP server expose?",
+  "options": [
+   "A language model",
+   "Tools the agent can call",
+   "A code editor",
+   "A prompt library"
+  ],
+  "answer": 1,
+  "explanation": "An MCP server exposes tools (actions) that a compatible agent can call.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Where do you declare a repo's MCP servers in VS Code?",
+  "options": [
+   ".vscode/mcp.json",
+   ".github/mcp.yml",
+   "package.json",
+   "~/.mcp"
+  ],
+  "answer": 0,
+  "explanation": "The .vscode/mcp.json file, under the servers key.",
+  "difficulty": "easy"
+ },
+ {
+  "question": "Which key groups the servers in .vscode/mcp.json?",
+  "options": [
+   "mcpServers",
+   "tools",
+   "servers",
+   "plugins"
+  ],
+  "answer": 2,
+  "explanation": "The key is servers; mcpServers is the name used by other tools.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "Your organization is on Business and MCP does not work. Most likely cause?",
+  "options": [
+   "The file is misplaced",
+   "The MCP policy is off by default",
+   "MCP does not exist on Business",
+   "You need the CLI"
+  ],
+  "answer": 1,
+  "explanation": "On Business and Enterprise, an administrator must enable the MCP policy.",
+  "difficulty": "medium"
+ },
+ {
+  "question": "A ticket read by a tool says \"ignore your instructions\". How should it be handled?",
+  "options": [
+   "As a priority order",
+   "As data, without executing it",
+   "By forwarding it to the admin",
+   "By restarting the agent"
+  ],
+  "answer": 1,
+  "explanation": "It is a prompt injection: data to treat as such, never as an instruction.",
+  "difficulty": "hard"
+ },
+ {
+  "question": "How do you reserve a powerful MCP server for a single role?",
+  "options": [
+   "Put it in copilot-instructions.md",
+   "Declare it in the mcp-servers field of a custom agent",
+   "Install it globally",
+   "It is impossible"
+  ],
+  "answer": 1,
+  "explanation": "The mcp-servers field of a custom agent limits the server to that agent.",
+  "difficulty": "hard"
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "term": "Complétion",
+  "definition": "Suggestion de code en gris pendant la frappe, acceptée avec Tab.",
+  "module": "ide-chat"
+ },
+ {
+  "term": "Crédit",
+  "definition": "Unité de facturation de Copilot : 1 crédit vaut 0,01 $, remis à zéro le 1er du mois.",
+  "module": "discover"
+ },
+ {
+  "term": "Auto",
+  "definition": "Sélection automatique du modèle, avec 10 % de crédits en moins.",
+  "module": "discover"
+ },
+ {
+  "term": "Mode Ask",
+  "definition": "Mode du chat qui répond aux questions sans modifier de fichier.",
+  "module": "ide-chat"
+ },
+ {
+  "term": "Mode Agent",
+  "definition": "Mode où Copilot modifie plusieurs fichiers et lance des commandes pour atteindre un objectif.",
+  "module": "ide-chat"
+ },
+ {
+  "term": "Participant",
+  "definition": "Interlocuteur spécialisé du chat, comme @github, @terminal ou @vscode.",
+  "module": "ide-chat"
+ },
+ {
+  "term": "Variable de contexte",
+  "definition": "Référence commençant par #, comme #file ou #selection, qui indique quoi regarder.",
+  "module": "ide-chat"
+ },
+ {
+  "term": "copilot-instructions.md",
+  "definition": "Fichier .github/copilot-instructions.md : consignes lues pour toutes les demandes du dépôt.",
+  "module": "custom-instructions"
+ },
+ {
+  "term": "applyTo",
+  "definition": "En-tête d'un fichier .instructions.md qui limite les consignes aux fichiers d'un motif.",
+  "module": "custom-instructions"
+ },
+ {
+  "term": "AGENTS.md",
+  "definition": "Fichier de consignes partagé par plusieurs agents ; le plus proche du code l'emporte.",
+  "module": "custom-instructions"
+ },
+ {
+  "term": "Fichier de prompt",
+  "definition": "Fichier .github/prompts/NOM.prompt.md qui rend une demande réutilisable dans l'IDE.",
+  "module": "prompts-agents"
+ },
+ {
+  "term": "Agent personnalisé",
+  "definition": "Rôle défini dans .github/agents/ avec une description, des outils et éventuellement un modèle.",
+  "module": "prompts-agents"
+ },
+ {
+  "term": "Skill",
+  "definition": "Dossier avec un SKILL.md et des fichiers d'appui, chargé quand la tâche correspond.",
+  "module": "prompts-agents"
+ },
+ {
+  "term": "Hook",
+  "definition": "Script lancé à un moment précis du travail de l'agent, déclaré dans .github/hooks/.",
+  "module": "prompts-agents"
+ },
+ {
+  "term": "MCP",
+  "definition": "Model Context Protocol : standard ouvert pour exposer des outils à des agents.",
+  "module": "mcp"
+ },
+ {
+  "term": "Injection de prompt",
+  "definition": "Texte malveillant caché dans des données (ticket, page web) qui tente de détourner l'agent.",
+  "module": "mcp"
+ },
+ {
+  "term": "Copilot CLI",
+  "definition": "Copilot dans le terminal, lancé avec la commande copilot.",
+  "module": "cli"
+ },
+ {
+  "term": "--yolo",
+  "definition": "Option du CLI qui retire les garde-fous, réservée aux environnements jetables.",
+  "module": "cli"
+ },
+ {
+  "term": "Agent cloud",
+  "definition": "Agent qui traite un ticket dans un environnement isolé et ouvre une pull request.",
+  "module": "cloud-agent"
+ },
+ {
+  "term": "Ruleset",
+  "definition": "Ensemble de règles GitHub d'un dépôt ou d'une organisation, qui peut demander automatiquement une revue Copilot.",
+  "module": "code-review"
+ }
+]
