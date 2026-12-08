@@ -3,7 +3,7 @@
 // base can serve another course by changing this file, the palette and content/.
 export const BRAND = {
   slug: "copilot-academy",
-  siteUrl: "https://copilot-academy.vercel.app",
+  siteUrl: "https://copilot-academy-gamma.vercel.app",
   repoUrl: "https://github.com/riadh-mnasri/copilot-academy",
   progressKey: "copilot-academy-progress-v1",
   agentLabel: "Copilot",

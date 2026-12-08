@@ -2,7 +2,7 @@
 
 A hands-on, bilingual (French, English) course to get the most out of **GitHub Copilot**, from the editor to the pull request: illustrated lessons, explained quizzes, a final exam, exercises with solutions, guided projects, cheat sheets and a glossary. Progress is stored in the browser, no account needed.
 
-**Live site: [copilot-academy.vercel.app](https://copilot-academy.vercel.app)**
+**Live site: [copilot-academy-gamma.vercel.app](https://copilot-academy-gamma.vercel.app)**
 
 [Version française](README.md)
 

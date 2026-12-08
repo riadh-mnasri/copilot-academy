@@ -2,7 +2,7 @@
 
 Formation pratique et bilingue (français, anglais) pour tirer le meilleur de **GitHub Copilot**, de l'éditeur à la pull request : leçons illustrées, quiz expliqués, examen final, exercices corrigés, projets guidés, fiches mémo et glossaire. Progression enregistrée dans le navigateur, sans compte.
 
-**Site en ligne : [copilot-academy.vercel.app](https://copilot-academy.vercel.app)**
+**Site en ligne : [copilot-academy-gamma.vercel.app](https://copilot-academy-gamma.vercel.app)**
 
 [English version](README.en.md)
 
