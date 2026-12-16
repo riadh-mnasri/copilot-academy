@@ -57,6 +57,19 @@ The agent only has the issue, the repo and its instructions (module 03). A good 
 > [!WARNING] Do not merge without reading
 > The agent can produce code that passes the tests without meeting the need. Review the diff, run the app if needed, as for any contribution.
 
+## Testing in the cloud sandbox
+
+Since December 15, 2026, a cloud session does more than produce a diff:
+
+- a **file browser** to browse, upload and download files (Copilot app, VS Code, github.com);
+- a **terminal** in the sandbox (github.com, GitHub Mobile, Copilot app);
+- **port forwarding** to open the web app or API the agent started (phased rollout in December on all plans);
+- connection to a **Tailscale** network with the `COPILOT_TAILSCALE_AUTH_KEY` agent secret;
+- **computer use**: the agent can drive a graphical interface in the cloud session.
+
+> [!TIP] Check before you review
+> Ask the agent to start the app and open the forwarded port: you validate real behavior, not just the diff.
+
 ## Iterating
 
 If the result is not right, leave a review comment on the pull request mentioning `@copilot`: the agent picks the task back up and pushes new commits. Precise comments ("the function must also handle null dates, add the test") work better than a plain "it doesn't work".

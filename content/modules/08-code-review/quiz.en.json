@@ -20,7 +20,7 @@
    "Adaptive"
   ],
   "answer": 1,
-  "explanation": "Balanced is the default level.",
+  "explanation": "Balanced is the default level until January 14, 2027, when Adaptive replaces it.",
   "difficulty": "easy"
  },
  {
@@ -70,5 +70,17 @@
   "answer": 2,
   "explanation": "excludeAgent: \"code-review\" removes that instructions file from review.",
   "difficulty": "hard"
+ },
+ {
+  "question": "Which scans can Copilot code review run since December 15, 2026?",
+  "options": [
+   "Secrets, vulnerable dependencies and licenses",
+   "Performance and test coverage",
+   "Accessibility and SEO",
+   "None, the review only comments"
+  ],
+  "answer": 0,
+  "explanation": "All three scans are GA and off by default.",
+  "difficulty": "medium"
  }
 ]

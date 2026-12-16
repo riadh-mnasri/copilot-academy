@@ -57,6 +57,19 @@ L'agent n'a que le ticket, le dépôt et ses consignes (module 03). Un bon ticke
 > [!WARNING] Ne fusionnez pas sans lire
 > L'agent peut produire un code qui passe les tests sans répondre au besoin. Relisez le diff, lancez l'application si nécessaire, comme pour n'importe quelle contribution.
 
+## Tester dans le bac à sable cloud
+
+Depuis le 15 décembre 2026, une session cloud ne se limite plus à produire un diff :
+
+- un **navigateur de fichiers** pour parcourir, envoyer et télécharger des fichiers (app Copilot, VS Code, github.com) ;
+- un **terminal** dans le bac à sable (github.com, GitHub Mobile, app Copilot) ;
+- la **redirection de ports** pour ouvrir l'application web ou l'API lancée par l'agent (déploiement progressif en décembre sur tous les plans) ;
+- la connexion à un réseau **Tailscale** avec le secret d'agent `COPILOT_TAILSCALE_AUTH_KEY` ;
+- le **computer use** : l'agent peut piloter une interface graphique dans la session cloud.
+
+> [!TIP] Vérifier avant de relire
+> Demandez à l'agent de démarrer l'application et ouvrez le port redirigé : vous validez le comportement réel, pas seulement le diff.
+
 ## Faire itérer
 
 Si le résultat ne convient pas, laissez un commentaire de revue sur la pull request en mentionnant `@copilot` : l'agent reprend la tâche et pousse de nouveaux commits. Des commentaires précis (« la fonction doit aussi gérer les dates nulles, ajoute le test ») donnent de meilleurs résultats qu'un simple « ça ne marche pas ».

@@ -11,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/projects",
     "/exam",
     "/cheatsheets",
+    "/news",
     "/glossary",
     ...getModules("fr").flatMap((m) => [`/modules/${m.slug}`, `/modules/${m.slug}/quiz`]),
     ...getProjects("fr").map((p) => `/projects/${p.slug}`),

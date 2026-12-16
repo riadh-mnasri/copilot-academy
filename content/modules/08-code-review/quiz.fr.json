@@ -20,7 +20,7 @@
    "Adaptive"
   ],
   "answer": 1,
-  "explanation": "Balanced est le niveau par défaut.",
+  "explanation": "Balanced est le niveau par défaut jusqu'au 14 janvier 2027, date à laquelle Adaptive le remplace.",
   "difficulty": "easy"
  },
  {
@@ -70,5 +70,17 @@
   "answer": 2,
   "explanation": "excludeAgent: \"code-review\" retire ce fichier de consignes de la revue.",
   "difficulty": "hard"
+ },
+ {
+  "question": "Quelles analyses la revue Copilot peut-elle lancer depuis le 15 décembre 2026 ?",
+  "options": [
+   "Secrets, dépendances vulnérables et licences",
+   "Performance et couverture de tests",
+   "Accessibilité et SEO",
+   "Aucune, la revue ne fait que commenter"
+  ],
+  "answer": 0,
+  "explanation": "Les trois analyses sont en GA et désactivées par défaut.",
+  "difficulty": "medium"
  }
 ]

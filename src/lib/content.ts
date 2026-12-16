@@ -233,3 +233,8 @@ export function getSearchIndex(locale: Locale): SearchEntry[] {
   }
   return entries;
 }
+
+export function getNews(locale: Locale): string {
+  const file = path.join(ROOT, `news.${locale}.md`);
+  return fs.existsSync(file) ? read(file) : "";
+}

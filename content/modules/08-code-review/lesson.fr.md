@@ -12,7 +12,7 @@ objectives:
 takeaways:
   - "On demande une revue en ajoutant Copilot dans Reviewers."
   - "Le ruleset « Automatically request Copilot code review » la déclenche sur chaque pull request."
-  - "Quatre niveaux d'effort : Lite, Balanced (par défaut), Max et Adaptive (preview), d'environ 0,25 $ à 10 $ la revue."
+  - "Quatre niveaux d'effort : Lite, Balanced (par défaut), Max et Adaptive, d'environ 0,25 $ à 10 $ la revue."
   - "Les administrateurs contrôlent les modèles, MCP, l'agent cloud et le budget de crédits."
 ---
 
@@ -41,9 +41,15 @@ Deux façons de ne plus y penser :
 | Lite | environ 0,25 $ | Petites pull requests, corrections simples |
 | Balanced | environ 1,50 $ | Le défaut, adapté à la plupart des changements |
 | Max | environ 10 $ | Code critique : paiement, authentification, sécurité |
-| Adaptive (preview) | variable | Laisse Copilot ajuster l'effort à la pull request |
+| Adaptive | variable | Copilot choisit Lite, Balanced ou Max selon la pull request ; défaut à partir du 14 janvier 2027 |
 
 Les montants sont prélevés sur les crédits (1 crédit = 0,01 $). Une équipe qui ouvre 200 pull requests par mois en Balanced consomme environ 300 $ de crédits pour la revue seule.
+
+Depuis le 15 décembre 2026, Adaptive et Max sont en disponibilité générale. Max enchaîne des passes de revue indépendantes avec des modèles de fournisseurs différents. Le 14 janvier 2027, le niveau par défaut passera de Balanced à Adaptive.
+
+## Les analyses de sécurité
+
+La revue peut aussi lancer trois analyses, en disponibilité générale depuis le 15 décembre 2026 et **désactivées par défaut** : Secret Protection AI Scan (secrets exposés), vulnérabilités des dépendances et conformité des licences. Les commentaires peuvent être filtrés par sévérité depuis le 9 décembre.
 
 > [!WARNING] Max partout coûte cher
 > Réservez Max aux dossiers sensibles. Un ruleset par dossier ou par dépôt critique évite de payer le niveau maximal sur une faute de frappe.

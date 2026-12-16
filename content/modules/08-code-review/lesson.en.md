@@ -12,7 +12,7 @@ objectives:
 takeaways:
   - "You request a review by adding Copilot under Reviewers."
   - "The Automatically request Copilot code review ruleset rule triggers it on every pull request."
-  - "Four effort levels: Lite, Balanced (default), Max and Adaptive (preview), from about $0.25 to $10 per review."
+  - "Four effort levels: Lite, Balanced (default), Max and Adaptive, from about $0.25 to $10 per review."
   - "Administrators control models, MCP, the cloud agent and the credit budget."
 ---
 
@@ -41,9 +41,15 @@ Two ways to stop thinking about it:
 | Lite | about $0.25 | Small pull requests, simple fixes |
 | Balanced | about $1.50 | The default, fits most changes |
 | Max | about $10 | Critical code: payments, authentication, security |
-| Adaptive (preview) | variable | Lets Copilot adjust effort to the pull request |
+| Adaptive | variable | Copilot picks Lite, Balanced or Max per pull request; default from January 14, 2027 |
 
 Amounts come out of credits (1 credit = $0.01). A team opening 200 pull requests a month on Balanced uses about $300 of credits for review alone.
+
+Since December 15, 2026, Adaptive and Max are generally available. Max runs independent review passes with models from different providers. On January 14, 2027, the default level changes from Balanced to Adaptive.
+
+## Security scans
+
+The review can also run three scans, generally available since December 15, 2026 and **off by default**: Secret Protection AI Scan (exposed secrets), dependency vulnerabilities and license compliance. Comments can be filtered by severity since December 9.
 
 > [!WARNING] Max everywhere is expensive
 > Keep Max for sensitive folders. A ruleset per critical folder or repo avoids paying the top level for a typo.

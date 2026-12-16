@@ -7,3 +7,5 @@
 **Good issue**: expected result, location, done criterion, limits.
 
 **Iterate**: a review comment mentioning `@copilot`.
+
+**Test**: file browser, terminal, port forwarding, Tailscale (`COPILOT_TAILSCALE_AUTH_KEY`), computer use (December 15, 2026).

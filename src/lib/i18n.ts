@@ -11,7 +11,7 @@ export function isLocale(value: string): value is Locale {
 const fr = {
   siteName: BRAND.fr.siteName,
   tagline: BRAND.fr.tagline,
-  nav: { modules: "Parcours", projects: "Projets", exam: "Examen", cheatsheets: "Fiches", glossary: "Glossaire", progress: "Progression" },
+  nav: { modules: "Parcours", projects: "Projets", exam: "Examen", cheatsheets: "Fiches", news: "Nouveautés", glossary: "Glossaire", progress: "Progression" },
   home: {
     kicker: BRAND.fr.kicker,
     title: `${BRAND.fr.titleStart} ${BRAND.fr.titleHighlight}`,
@@ -75,6 +75,7 @@ const fr = {
   },
   projects: { title: "Projets guidés", lead: BRAND.fr.projectsLead, steps: "étapes", open: "Ouvrir le projet", code: "Code de référence" },
   cheatsheets: { title: "Fiches mémo", lead: "L'essentiel de chaque module, pour réviser en cinq minutes." },
+  news: { title: "Nouveautés", lead: "Les changements récents de l'écosystème, datés et sourcés, avec le module où ils sont traités." },
   glossary: { title: "Glossaire", lead: "Les termes du domaine, définis simplement.", search: "Rechercher un terme...", empty: "Aucun terme ne correspond à votre recherche." },
   progress: {
     title: "Ma progression",
@@ -100,7 +101,7 @@ export type Dictionary = typeof fr;
 const en: Dictionary = {
   siteName: BRAND.en.siteName,
   tagline: BRAND.en.tagline,
-  nav: { modules: "Course", projects: "Projects", exam: "Exam", cheatsheets: "Cheat sheets", glossary: "Glossary", progress: "Progress" },
+  nav: { modules: "Course", projects: "Projects", exam: "Exam", cheatsheets: "Cheat sheets", news: "What's new", glossary: "Glossary", progress: "Progress" },
   home: {
     kicker: BRAND.en.kicker,
     title: `${BRAND.en.titleStart} ${BRAND.en.titleHighlight}`,
@@ -164,6 +165,7 @@ const en: Dictionary = {
   },
   projects: { title: "Guided projects", lead: BRAND.en.projectsLead, steps: "steps", open: "Open the project", code: "Reference code" },
   cheatsheets: { title: "Cheat sheets", lead: "The essentials of each module, to revise in five minutes." },
+  news: { title: "What's new", lead: "Recent changes in the ecosystem, dated and sourced, with the module that covers them." },
   glossary: { title: "Glossary", lead: "The field's vocabulary, defined simply.", search: "Search a term...", empty: "No term matches your search." },
   progress: {
     title: "My progress",

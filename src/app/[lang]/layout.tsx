@@ -63,6 +63,7 @@ export default async function LangLayout({ children, params }: LayoutProps<"/[la
     { href: `/${lang}/projects`, label: t.nav.projects },
     { href: `/${lang}/exam`, label: t.nav.exam },
     { href: `/${lang}/cheatsheets`, label: t.nav.cheatsheets },
+    { href: `/${lang}/news`, label: t.nav.news },
     { href: `/${lang}/glossary`, label: t.nav.glossary },
     { href: `/${lang}/progress`, label: t.nav.progress },
   ];
