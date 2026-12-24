@@ -33,7 +33,7 @@ Plus vous montez, plus Copilot agit seul et plus la relecture compte. Un agent q
 
 ## Les surfaces
 
-- **Dans l'IDE** (VS Code, Visual Studio, JetBrains et d'autres) : complétions, chat et modes Ask, Plan et Agent.
+- **Dans l'IDE** (VS Code, Visual Studio, JetBrains, Xcode et d'autres) : complétions, chat et modes Ask, Plan et Agent.
 - **Dans le terminal** : Copilot CLI, lancé avec la commande `copilot`.
 - **Sur github.com** : chat, agent cloud à qui l'on assigne un ticket, revue de code des pull requests.
 

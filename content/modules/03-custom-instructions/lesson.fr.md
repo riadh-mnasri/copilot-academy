@@ -64,5 +64,7 @@ Trois niveaux coexistent :
 
 En cas de conflit, cet ordre décide : personnel, puis dépôt, puis organisation. Dans Copilot CLI, les consignes personnelles se trouvent dans `~/.copilot/copilot-instructions.md`.
 
+Pour les retrouver dans vos sessions cloud, placez-les dans le dossier `.copilot` de votre dépôt de dotfiles, puis activez **Sync your customizations to the cloud** dans les réglages de Copilot (depuis le 17 décembre 2026). Vos skills et agents personnels suivent aussi. [Documentation](https://docs.github.com/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/personalize-cloud-sessions).
+
 > [!WARNING] Restez court
 > Un fichier de deux pages se dilue. Gardez l'essentiel dans `copilot-instructions.md` et déplacez le reste dans des fichiers ciblés.

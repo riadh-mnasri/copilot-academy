@@ -1,4 +1,15 @@
-Update of December 16, 2026. Official source: [GitHub Changelog, Copilot label](https://github.blog/changelog/label/copilot/).
+Update of December 24, 2026. Official source: [GitHub Changelog, Copilot label](https://github.blog/changelog/label/copilot/).
+
+## Week of December 17 to 24, 2026
+
+- **Claude Opus 5.6 and Claude Sonnet 5.6** generally available (December 21, gradual rollout). Sonnet 5.6 starts with Copilot Pro, Opus 5.6 with Pro+. See [module 1](/en/modules/discover). [Announcement](https://github.blog/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/).
+- **Gemini Helium** generally available (December 18) on paid plans with usage-based billing. [Announcement](https://github.blog/changelog/2026-12-18-gemini-helium-in-github-copilot/).
+- **Retired models** (December 18): Kimi K3, replaced by Kimi K3.1 Pro, and MAI-Code-1.1-Flash, replaced by MAI Code 2 Flash. [Announcement](https://github.blog/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/).
+- **Dotfiles in the cloud** (December 17): your personal skills, agents and instructions follow your cloud sessions from the `.copilot` folder of your dotfiles repository. See [module 3](/en/modules/custom-instructions). [Announcement](https://github.blog/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/).
+- **Copilot for JetBrains** (December 24): cron trigger for automations (preview), handoff from inline chat to Copilot Chat, answers to requests from an MCP server. Assisted approvals are generally available. [Announcement](https://github.blog/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/).
+- **Copilot in Xcode** generally available with Xcode 27.3 (December 16), on all plans. [Announcement](https://github.blog/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/).
+- **GitHub MCP server** (December 17): the `list_code_quality_findings` tool lists a repository's code quality findings. See [module 5](/en/modules/mcp). [Announcement](https://github.blog/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server/).
+- **GitHub Mobile** (December 18): an enterprise can turn Copilot off in the mobile app while keeping it on github.com. [Announcement](https://github.blog/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/).
 
 ## Week of December 9 to 16, 2026
 

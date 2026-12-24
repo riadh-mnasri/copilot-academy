@@ -64,5 +64,7 @@ Three levels coexist:
 
 On conflict, this order decides: personal, then repo, then organization. In Copilot CLI, personal instructions live in `~/.copilot/copilot-instructions.md`.
 
+To use them in your cloud sessions, put them in the `.copilot` folder of your dotfiles repository, then turn on **Sync your customizations to the cloud** in Copilot settings (since December 17, 2026). Your personal skills and agents follow too. [Documentation](https://docs.github.com/copilot/how-tos/copilot-on-github/customize-copilot/customize-cloud-agent/personalize-cloud-sessions).
+
 > [!WARNING] Keep it short
 > A two-page file gets diluted. Keep the essentials in `copilot-instructions.md` and move the rest into targeted files.

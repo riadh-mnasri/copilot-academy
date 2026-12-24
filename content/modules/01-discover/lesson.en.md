@@ -33,7 +33,7 @@ The higher you go, the more Copilot acts alone and the more the review matters. 
 
 ## The surfaces
 
-- **In the IDE** (VS Code, Visual Studio, JetBrains and others): completions, chat and the Ask, Plan and Agent modes.
+- **In the IDE** (VS Code, Visual Studio, JetBrains, Xcode and others): completions, chat and the Ask, Plan and Agent modes.
 - **In the terminal**: Copilot CLI, started with the `copilot` command.
 - **On github.com**: chat, a cloud agent you assign issues to, pull request code review.
 
